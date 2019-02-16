@@ -1,9 +1,9 @@
 Scouting Leads have two sets of tasks lists:
 
-## Preparation
+# Preparation
 Before the event starts (and first thing on event day), follow the steps in the [[preparation task list|Scouting Lead preparation]].
 
-## During the event
+# During the event
 
 ### To see how pit scouting is going
 Go into the [Pit Scouting](https://scouting.team102.org/dashboard/pits) option in the top nav bar to track which teams have been scouted (greyed out) and which teams still need to be scouted (still orange)
