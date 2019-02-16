@@ -6,8 +6,10 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
 
   * **[[Wiki Style Guide]]**
   * **[[How to use the Scoring App]]**
-    * [[Scout]]
-    * [[Admin]]
+    * [[Event teams]]
+    * [[Spectators]]
+    * [[Scouts]]
+    * [[Administration]]
     * [[Scouting Lead runbook]]
   * **[[How to set up for development]]**
     * [[Install]]
