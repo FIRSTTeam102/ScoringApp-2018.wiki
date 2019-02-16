@@ -1,9 +1,10 @@
-This page is a notice on how to edit libgdx wiki pages. Please read this before contributing to the libgdx wiki.
+This page is a notice on how to edit libgdx wiki pages. Please read this before contributing to the Team 102 Scoring App wiki.
 
+The majority of this page was originally sourced from [https://github.com/libgdx/libgdx/wiki/Wiki-Style-Guide](the LibGDX wiki style guide)
 
 ## Questions ##
 
-If you have any questions about how to edit this wiki, please do not hesitate to ask! See our [[community  page | Community & Support]] for more information.
+If you have any questions about how to edit this wiki, please do not hesitate to ask!
 
 ## General Syntax ##
 
