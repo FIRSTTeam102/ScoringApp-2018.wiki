@@ -5,7 +5,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
 ## **[[Looking for help?|Getting Help]]**
 
   * **[[Wiki Style Guide]]**
-  * **[[How to use]]**
+  * **[[How to use the Scoring App]]**
     * [[Scout]]
     * [[Admin]]
   * **[[How to set up for development]]**
