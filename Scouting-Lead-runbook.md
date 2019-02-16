@@ -1,8 +1,5 @@
-# Scouting Lead runbook
-
-  * **[[How to use the Scoring App]]**
-    * [[Event teams]]
-    * [[Spectators]]
+Scouting Leads have two sets of tasks lists:
+    * [[Foo][Scouting Lead preparation]]
     * [[Scouts]]
     * [[Administration]]
     * [[Scouting Lead runbook]]
