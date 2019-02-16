@@ -1,6 +1,6 @@
 This page is a notice on how to edit libgdx wiki pages. Please read this before contributing to the Team 102 Scoring App wiki.
 
-The majority of this page was originally sourced from [the LibGDX wiki style guide](https://github.com/libgdx/libgdx/wiki/Wiki-Style-Guide)
+Almost all of this page was lifted directly from [the LibGDX wiki style guide](https://github.com/libgdx/libgdx/wiki/Wiki-Style-Guide) - thanks!
 
 ## Questions ##
 
@@ -12,7 +12,7 @@ We use Markdown in this wiki, [heres a reference](https://github.com/adam-p/mark
 
 ## Style ##
 
-*(This section is mostly just so sinistersnare does not go crazy looking at different syntax styles all the time... 'consistency is key')*
+*(This section is mostly just so no one goes crazy looking at different syntax styles all the time... 'consistency is key')*
 
 This section is for the markdown that is used, it will have no user facing changes, so does not particularly matter to the lay-reader.
 
