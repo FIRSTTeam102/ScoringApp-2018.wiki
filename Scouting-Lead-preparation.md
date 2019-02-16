@@ -33,14 +33,14 @@
   * Re-type in your password to confirm; go back to the Admin Index
   * Click on the “Pit Scouting” option in the top nav bar to see Pit Scouting assignments
 
-Wait for the match schedule to be released and uploaded
-Go into “See matches for the current event”
-Click Update all matches
-A list of unplayed matches will show up once the data is available online
-Repeat if needed; perhaps watch the “The Blue Alliance” app to see when their data refreshes
-Go back to the Admin Index
-Go into “Scouting Pairs”
-Click Allocate teams@matches to MATCH SCORING
-THIS ACTION DELETES EXISTING MATCH SCOUTING DATA FOR THIS EVENT IF ANY EXISTS
-Re-type in your password to confirm; go back to the Admin Index
-Click on the “Match Scouting” option in the top nav bar to see upcoming Match Scouting assignments
+## Wait for the match schedule to be released and uploaded
+* Go into “See matches for the current event”
+* Click Update all matches
+* A list of unplayed matches will show up once the data is available online
+* Repeat if needed; perhaps watch the “The Blue Alliance” app to see when their data refreshes
+* Go back to the Admin Index
+* Go into “Scouting Pairs”
+* Click Allocate teams@matches to MATCH SCORING
+* THIS ACTION DELETES EXISTING MATCH SCOUTING DATA FOR THIS EVENT IF ANY EXISTS
+* Re-type in your password to confirm; go back to the Admin Index
+* Click on the “Match Scouting” option in the top nav bar to see upcoming Match Scouting assignments
