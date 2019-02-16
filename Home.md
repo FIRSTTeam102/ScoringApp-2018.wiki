@@ -11,7 +11,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
     * [[Instructions for scouts|HowTo Scouts]]
     * [[Administration tasks|HowTo Admin]]
     * [[Scouting Lead runbook|HowTo Scouting Lead]]
-  * **How to set up for development**
+  * **Setting up for development**
     * [[Install]]
     * [[Configure]]
     * [[Start/stop/test]]
