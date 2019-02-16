@@ -1,4 +1,4 @@
-![logo](http://libgdx.badlogicgames.com/img/logo.png)
+![logo](https://scouting.team102.org/images/deepspace-header-300px.png)
 
 Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Scoring App. If you find information out of date, please contact the team.
 
