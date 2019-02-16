@@ -1,2 +1,24 @@
-Welcome to the ScoringApp-2018 wiki!
-hi
+![logo](http://libgdx.badlogicgames.com/img/logo.png)
+
+Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Scoring App. If you find information out of date, please contact the team.
+
+## **[[Looking for help?|Getting Help]]**
+
+  * **[[Wiki Style Guide]]**
+  * **[[How to use]]**
+    * [[Scout]]
+    * [[Admin]]
+  * **[[How to set up for development]]**
+    * [[Install]]
+    * [[Configure]]
+    * [[Start/stop/test]]
+    * [[Sync source]]
+  * **[[Code breakdown]]**
+    * [[Routes]]
+    * [[Views]]
+    * [[Styles]]
+  * **[[Sysadmin runbook]]**
+    * [[Start, stop, restart]]
+    * [[Where to find logs]]
+    * [[Backup/restore database]]
+
