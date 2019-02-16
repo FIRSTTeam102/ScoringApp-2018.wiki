@@ -1,4 +1,5 @@
-# Preparation
+# Before event day
+## Preparation
 * Log in via “Admin Login”, you should be in the Admin Index
 * Go into “Load/Update events”
   * Note the ‘event key’ for the event - e.g., 2018njbri
@@ -11,12 +12,13 @@
 * Go into “Scouting Pairs”
 * Delete all pairs; go back to Admin Index
 
-# Team member updates
+## Team member updates
 * Go into “Manage Members”
 * Make any user changes <if any needed> - add new, change names, change subteams
   * Change users one at a time - click Update for each row one change at a time
 
-# After final attendance is taken at the event site the first morning
+# Event day morning
+## After final attendance is taken at the event site the first morning
 * Go into “Set who is present”
 * Adjust checkmarks and click Update {at bottom}; go back to Admin Index
 * Go into “Scouting Pairs”
