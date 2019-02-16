@@ -34,13 +34,13 @@
   * **Click on the [Pit Scouting](https://scouting.team102.org/dashboard/pits) option in the top nav bar to see Pit Scouting assignments**
 
 ## Wait for the match schedule to be released and uploaded
-* Go into “See matches for the current event”
+* Go into [See matches for the current event](https://scouting.team102.org/admin/current/matches)
 * Click **Update all matches**
   * A list of unplayed matches will show up once the data is available online
-  * Repeat if needed; perhaps watch the “The Blue Alliance” app to see when their data refreshes
+  * Repeat if needed; perhaps watch the [The Blue Alliance](https://www.thebluealliance.com/) app to see when their data refreshes
   * Go back to the [Admin Index](https://scouting.team102.org/admin)
-* Go into “Scouting Pairs”
+* Go into [Scouting Pairs](https://scouting.team102.org/admin/scoutingpairs)
 * Click **Allocate teams@matches to MATCH SCORING**
-  * THIS ACTION DELETES EXISTING MATCH SCOUTING DATA FOR THIS EVENT IF ANY EXISTS
+  * _**THIS ACTION DELETES EXISTING MATCH SCOUTING DATA FOR THIS EVENT IF ANY EXISTS**_
   * Re-type in your password to confirm; go back to the [Admin Index](https://scouting.team102.org/admin)
-  * Click on the “Match Scouting” option in the top nav bar to see upcoming Match Scouting assignments
+  * **Click on the [Match Scouting](https://scouting.team102.org/dashboard/matches) option in the top nav bar to see upcoming Match Scouting assignments**
