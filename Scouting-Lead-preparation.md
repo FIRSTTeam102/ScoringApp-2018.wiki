@@ -1,15 +1,15 @@
 # Preparation
-1. Log in via “Admin Login”, you should be in the Admin Index
-1. Go into “Load/Update events”
+* Log in via “Admin Login”, you should be in the Admin Index
+* Go into “Load/Update events”
   * Note the ‘event key’ for the event - e.g., 2018njbri
   * Click Teams to load in team data for this event; go back to Admin Index
-1. Type in the ‘event key’ and click “Set current eventId”
-  1. The ‘Current Event’ label should switch to the new ID
-1. Go into “See matches for the current event”
-1. Click Update All Matches
-  1. Matches will be listed once the data comes into the feed; go back to the Admin Index
-1. Go into “Scouting Pairs”
-1. Delete all pairs; go back to Admin Index
+* Type in the ‘event key’ and click “Set current eventId”
+  * The ‘Current Event’ label should switch to the new ID
+* Go into “See matches for the current event”
+* Click Update All Matches
+  * Matches will be listed once the data comes into the feed; go back to the Admin Index
+* Go into “Scouting Pairs”
+* Delete all pairs; go back to Admin Index
 
 Team member updates
 Go into “Manage Members”
