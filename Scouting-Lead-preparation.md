@@ -11,25 +11,25 @@
 * Go into “Scouting Pairs”
 * Delete all pairs; go back to Admin Index
 
-Team member updates
-Go into “Manage Members”
-Make any user changes <if any needed> - add new, change names, change subteams
-Change users one at a time - click Update for each row one change at a time
+# Team member updates
+* Go into “Manage Members”
+* Make any user changes <if any needed> - add new, change names, change subteams
+  * Change users one at a time - click Update for each row one change at a time
 
-After final attendance is taken at the event site the first morning
-Go into “Set who is present”
-Adjust checkmarks and click Update {at bottom}; go back to Admin Index
-Go into “Scouting Pairs”
-Only non-leads & non-drive should be showing!
-If a Team Lead is not at the event, and a Second needs to be elevated to Lead:
-Go back to “Manage Members”
-Change the subteam of the Second to ‘lead’
-Go back to “Scouting Pairs” - they should no longer appear in the lists
-Form the desired scouting subteams - can be 1, 2, or 3 people
-Click Allocate teams to PIT SCOUTING
-THIS ACTION DELETES EXISTING PIT SCOUTING DATA FOR THIS EVENT IF ANY EXISTS
-Re-type in your password to confirm; go back to the Admin Index
-Click on the “Pit Scouting” option in the top nav bar to see Pit Scouting assignments
+# After final attendance is taken at the event site the first morning
+* Go into “Set who is present”
+* Adjust checkmarks and click Update {at bottom}; go back to Admin Index
+* Go into “Scouting Pairs”
+  * Only non-leads & non-drive should be showing!
+  * If a Team Lead is not at the event, and a Second needs to be elevated to Lead:
+    * Go back to “Manage Members”
+    * Change the subteam of the Second to ‘lead’
+    * Go back to “Scouting Pairs” - they should no longer appear in the lists
+* Form the desired scouting subteams - can be 1, 2, or 3 people
+* Click Allocate teams to PIT SCOUTING
+  * THIS ACTION DELETES EXISTING PIT SCOUTING DATA FOR THIS EVENT IF ANY EXISTS
+  * Re-type in your password to confirm; go back to the Admin Index
+  * Click on the “Pit Scouting” option in the top nav bar to see Pit Scouting assignments
 
 Wait for the match schedule to be released and uploaded
 Go into “See matches for the current event”
