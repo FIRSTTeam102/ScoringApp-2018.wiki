@@ -22,10 +22,6 @@ Some assignments may be blank due to resource constraints; if so, find someone t
 Once scores are in the system, that match is now flagged as completed/finished.
 
 ### To audit how well people have been doing with match scouting
-Go to the Admin Index; go into “Scouting audit”
-For each assigned scouter, will show a green ‘Y’ if they did the scouting, a yellow ‘C’ if it was done but someone else covered it for them, or a red ‘N’ if it wasn’t done at all
+Go to the [Admin Index](https://scouting.team102.org/admin); go into [Scouting audit](https://scouting.team102.org/admin/audit)
 
-
-* [[Scouts]]
-* [[Administration]]
-* [[Scouting Lead runbook]]
+For each assigned scouter, will show a ‘Y’ if they did the scouting, a ‘C’ if it was done but someone else covered it for them, or an ‘N’ if it wasn’t done at all.
