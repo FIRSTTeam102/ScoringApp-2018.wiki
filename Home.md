@@ -10,7 +10,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
     * [[Tips for spectators|HowTo Spectators]]
     * [[Instructions for scouts|HowTo Scouts]]
     * [[Administration tasks|HowTo Admin]]
-    * [[Scouting Lead runbook]]
+    * [[Scouting Lead runbook|HowTo Scouting Lead]]
   * **How to set up for development**
     * [[Install]]
     * [[Configure]]
