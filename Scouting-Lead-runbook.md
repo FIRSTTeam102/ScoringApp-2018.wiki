@@ -16,7 +16,7 @@ Some assignments may be blank due to resource constraints; if so, find someone t
 ### As matches are completed
 1. Watch [The Blue Alliance](https://www.thebluealliance.com/) website (or app) for the match data to appear online
 1. Go to the [Admin Index](https://scouting.team102.org/admin); go into [See matches for the current event](https://scouting.team102.org/admin/current/matches)
-1. Click the Update button for the just-completed-and-updated match
+1. **Click the Update button** for the just-completed-and-updated match
 1. When TBA data is available, scores will appear for that match. (If no scores appear yet, wait a short amount of time and then try to pull again)
 
 Once scores are in the system, that match is now flagged as completed/finished.
