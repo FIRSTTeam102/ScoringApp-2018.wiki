@@ -1,8 +1,8 @@
 # Preparation
   1. Log in via “Admin Login”, you should be in the Admin Index
   1. Go into “Load/Update events”
-    1. Note the ‘event key’ for the event - e.g., 2018njbri
-    1. Click Teams to load in team data for this event; go back to Admin Index
+    * Note the ‘event key’ for the event - e.g., 2018njbri
+    * Click Teams to load in team data for this event; go back to Admin Index
   1. Type in the ‘event key’ and click “Set current eventId”
     1. The ‘Current Event’ label should switch to the new ID
   1. Go into “See matches for the current event”
