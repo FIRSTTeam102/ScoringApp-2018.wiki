@@ -5,23 +5,22 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
 ## **[[Looking for help?|Getting Help]]**
 
   * **[[Wiki Style Guide]]**
-  * **[[How to use the Scoring App]]**
+  * **How to use the Scoring App**
     * [[Event teams]]
     * [[Spectators]]
     * [[Scouts]]
     * [[Administration]]
     * [[Scouting Lead runbook]]
-  * **[[How to set up for development]]**
+  * **How to set up for development**
     * [[Install]]
     * [[Configure]]
     * [[Start/stop/test]]
     * [[Sync source]]
-  * **[[Code breakdown]]**
+  * **Code breakdown**
     * [[Routes]]
     * [[Views]]
     * [[Styles]]
-  * **[[Sysadmin runbook]]**
+  * **Sysadmin runbook**
     * [[Start, stop, restart]]
     * [[Where to find logs]]
     * [[Backup/restore database]]
-
