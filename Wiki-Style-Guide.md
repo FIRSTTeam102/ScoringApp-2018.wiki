@@ -8,7 +8,7 @@ If you have any questions about how to edit this wiki, please do not hesitate to
 
 ## General Syntax ##
 
-We use Markdown in this wiki, [heres a reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Please learn your way around with this, as to avoid markup differences.
+We use Markdown in this wiki, [here's a reference](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet). Please learn your way around with this, as to avoid markup differences.
 
 ## Style ##
 
