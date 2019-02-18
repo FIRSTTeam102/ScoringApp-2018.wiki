@@ -18,7 +18,8 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
     * [[Install|Dev Install]]
     * [[Configure|Dev Configure]]
     * [[General workflow|Dev Workflow]]
-  * **Code breakdown**
+  * **App breakdown**
+    * [[Server notes|Code Server]]
     * [[Routes|Code Routes]]
     * [[Views|Code Views]]
     * [[Styles|Code Styles]]
