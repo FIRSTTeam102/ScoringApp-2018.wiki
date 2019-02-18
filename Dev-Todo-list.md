@@ -6,7 +6,7 @@
 
 - [ ] Manual match schedule / scores
 - [ ] Update pit scouting data in place (with prior values visible)
-- [ ]Upload photos of robots during pit scouting (look this up) > may need Express Generator or Formidable 
+- [ ] Upload photos of robots during pit scouting (look this up) > may need Express Generator or Formidable 
    * [https://www.w3schools.com] ➞ uses Formidable
    * [https://scotch.io/tutorials] ➞ uses Express
 - [ ] Improve data displays (D3.js?)
