@@ -21,7 +21,7 @@ Includes references to shortcuts on _GEARHEADS-8_
 1. _If ScoringApp-2018 is not already open:_ **File > Open Folder** or **Ctrl + K, Ctrl + O;** then open C:\users\Team102\workspace\ScoringApp-2018
 1. **Ctrl + `** to open terminal
    1. Make sure either PowerShell or cmd is selected in the dropdown
-   1. Enter mongod to open database
+   1. Enter `mongod` to run the database
    1. If you get an error: Check C:\data\db. If it does not exist, create it.
 1. Add a new terminal (**Ctrl + Shift + `** or the **+** next to dropdown)
    1. Enter `npm install` if there are any new packages to install
