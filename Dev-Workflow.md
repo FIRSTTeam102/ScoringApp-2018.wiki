@@ -1,5 +1,6 @@
-# Notepad++ and CMD windows
+Includes references to shortcuts on _GEARHEADS-8_
 
+# Notepad++ and CMD windows
 1. Open **SourceTree**
    1. Click **fetch** to check for any commits made via other computers
    1. Click **pull** if there are any commits to get. _If there are no commits and nothing to push, skip steps c and d_
@@ -10,16 +11,35 @@
    1. If you get an error: Check C:\data\db. If it does not exist, create it.
 1. If you need to update the database:
    1. Delete the contents of C:\data\db.
-   1. Open downloads folder; Shift + Right click and Open PowerShell window here
-   1. Enter  mongodump --host team102.org:27017 --username gearheads --password Gearhe3ads4prezdent --authenticationDatabase admin --db local
-   1. Enter mongorestore --host localhost
+   1. Open downloads folder; **Shift + Right click** and **Open PowerShell window here**
+   1. Enter `mongodump --host team102.org:27017 --username {obfuscate} --password {obfuscate} --authenticationDatabase admin --db local`
+   1. Enter `mongorestore --host localhost`
    1. Close cmd or PowerShell
 1. To run Node.JS server
    1. Open C:\users\Team102\workspace\ScoringApp-2018 (Should be pinned to Quick Access)
-   1. Shift + Right click and Open PowerShell window here
+   1. **Shift + Right click** and **Open PowerShell window here**
    1. Enter  npm install if there are any new packages to install
    1. Enter nodemon start
 1. To edit files, open whatever you need in Notepad++.
+
+# Visual Studio Code
+1. Open **Visual Studio Code**
+1. _If ScoringApp-2018 is not already open:_ **File > Open Folder** or **Ctrl + K, Ctrl + O;** then open C:\users\Team102\workspace\ScoringApp-2018
+1. **Ctrl + `** to open terminal
+   1. Make sure either PowerShell or cmd is selected in the dropdown
+   1. Enter mongod to open database
+   1. If you get an error: Check C:\data\db. If it does not exist, create it.
+
+If you need to update the database:
+Delete the contents of C:\data\db.
+Open downloads folder; Shift + Right click and Open PowerShell window here
+Enter  mongodump --host team102.org:27017 --username gearheads --password Gearhe3ads4prezdent --authenticationDatabase admin --db local
+Enter mongorestore --host localhost
+Close cmd or PowerShell
+Add a new terminal (Ctrl + Shift + ` or the + next to dropdown)
+Enter npm install if there are any new packages to install
+Enter nodemon start
+To edit files, browse in the Explorer tab (Ctrl + Shift + E) and open by left-clicking once.
 
 ---
 
