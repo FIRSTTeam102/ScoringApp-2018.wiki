@@ -54,6 +54,15 @@
     			h4(class="gear-text-white") <b>#{data[element.id]}</b>
 ```
 
+# Admin interface
+Admin options:
+- [ ] See a scout’s upcoming assignments
+- [ ] Be able to periodically rotate match scouting assignments (?)
+- [ ] Audit match submissions - logs first, DB second, tabular view in UI eventually
+- [ ] Help for scouters
+- [ ] Adjust TBA match data ingestion to write numeric
+- [ ] Enable TBA pushing data rather than manual on-demand pull
+
 # Code cleanup/documentation (un-bold when cleaned up, un-italicize when fully documented)
 - [ ] _reports/ (view folder)_
    - [x] audit.js
