@@ -1,6 +1,6 @@
 # Table of contents
 
-
+[Scoring opportunities](#table-5-1-destination-deep-space-scoring-opportunities)
 
 ---
 
