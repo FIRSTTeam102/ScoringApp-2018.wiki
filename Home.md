@@ -1,5 +1,7 @@
 ![logo](https://scouting.team102.org/images/wiki-header-300px.png)
 
+  * **[[Deep Space scoring and rule violations cheatsheet|Cheatsheet 2019]]**
+
 Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Scoring App. If you find information out of date, please contact the team.
 
   * [[Current to-do list|Dev Todo list]]
@@ -8,7 +10,6 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
 
   * **[[Wiki Style Guide]]**
     * [[Wiki formatting test page]]
-  * **[[Deep Space scoring and rule violations cheatsheet|Cheatsheet 2019]]**
   * **How to use the Scoring App**
     * [[Useful pages for teams at an event|HowTo Event teams]]
     * [[Tips for spectators|HowTo Spectators]]
