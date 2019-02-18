@@ -13,6 +13,12 @@
 - [ ] Improve data displays (D3.js?)
 - [ ] Alliance selection process
 
+# Code cleanup/documentation (un-bold when cleaned up, un-italicize when fully documented)
+- [ ] x
+   - [ ] x
+- [ ] x
+   - [ ] x
+
 # Feedback
 * “What did you change?” option for pit scouting
 * TBA - Statuses data
