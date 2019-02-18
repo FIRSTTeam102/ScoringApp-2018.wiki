@@ -43,6 +43,7 @@
    - [ ] Pit scouting page
    - [ ] Dashboard
 - [ ] Align info readouts along vertical axis?
+```javascript
     when "textblock"
     	div(class="w3-row")
     		div(class="w3-col w3-right-align w3-cell-middle" style="width:48%")
@@ -51,7 +52,7 @@
     			| &nbsp;
     		div(class="w3-col w3-left-align w3-cell-middle" style="width:48%")
     			h4(class="gear-text-white") <b>#{data[element.id]}</b>
-
+```
 
 # Code cleanup/documentation (un-bold when cleaned up, un-italicize when fully documented)
 - [ ] _reports/ (view folder)_
