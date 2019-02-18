@@ -8,7 +8,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
 
   * [[Current to-do list|Dev Todo list]]
 
-## **[[Looking for help?|Getting Help]]**
+## **Docs**
 
   * **[[Wiki Style Guide]]**
     * [[Wiki formatting test page]]
