@@ -5,6 +5,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
 ## **[[Looking for help?|Getting Help]]**
 
   * **[[Wiki Style Guide]]**
+    * [[Wiki formatting test page]]
   * **How to use the Scoring App**
     * [[Useful pages for teams at an event|HowTo Event teams]]
     * [[Tips for spectators|HowTo Spectators]]
