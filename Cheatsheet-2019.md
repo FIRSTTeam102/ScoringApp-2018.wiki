@@ -14,3 +14,12 @@
 |**Tie**|Completing a MATCH with the same number of points as your opponent.|1 RP|
 |**Win**|Completing a MATCH with more points than your opponent.|2 RP|
 
+## Table 5-2 DESTINATION: DEEP SPACE rule violations
+
+|Penalty|Description|
+|---|---|
+|FOUL|a credit of three (3) points towards the opponent’s total score|
+|TECH FOUL|a credit of ten (10) points toward the opponent’s total score YELLOW CARD a warning issued by the Head REFEREE for egregious ROBOT or team member behavior or rule violations. A subsequent YELLOW CARD within the same tournament phase will lead to a RED CARD.|
+|RED CARD|a penalty assessed for egregious ROBOT or team member behavior or rule violations which results in a team being DISQUALIFIED for the MATCH.|
+|DISABLED|ROBOT is commanded to deactivate all outputs, rendering the ROBOT inoperable for the remainder of the MATCH.||
+|DISQUALIFIED|the state of a team in which they receive zero (0) MATCH points and zero (0) Ranking Points in a Qualification MATCH or causes their ALLIANCE to receive zero (0) MATCH points in a Playoff MATCH|
