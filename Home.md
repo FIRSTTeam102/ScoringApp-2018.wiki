@@ -8,7 +8,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
 
   * **[[Wiki Style Guide]]**
     * [[Wiki formatting test page]]
-  * **[[Deep Space scoring and fouls cheatsheet|Cheatsheet 2019]]**
+  * **[[Deep Space scoring and rule violations cheatsheet|Cheatsheet 2019]]**
   * **How to use the Scoring App**
     * [[Useful pages for teams at an event|HowTo Event teams]]
     * [[Tips for spectators|HowTo Spectators]]
