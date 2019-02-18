@@ -2,7 +2,13 @@
 
 * [Scoring opportunities](#table-5-1-destination-deep-space-scoring-opportunities)
 * [Qualification ranking tiebreakers](#table-table-12-2-qualification-match-ranking-criteria)
-
+* [Playoff tiebreakers](#table-12-3-playoff-match-tiebreaker-criteria)
+* [List of rules violations](#table-5-2-destination-deep-space-rule-violations)
+  * [Fouls](#list-of-fouls)
+  * [Tech fouls](#list-of-tech-fouls)
+  * [Yellow and red cards](#list-of-yellow-and-red-cards)
+  * [Actions leading to being disabled](#list-of-actions-leading-to-disabled)
+  * [Actions leading to being disqualified](#list-of-actions-leading-to-disqualified)
 
 ---
 
