@@ -15,21 +15,21 @@
 
 # Code cleanup/documentation (un-bold when cleaned up, un-italicize when fully documented)
 - [ ] _reports/ (view folder)_
-   - [ ] audit.js
-   - [ ] adminindex.js
+   - [x] audit.js
+   - [x] adminindex.js
       * */admin/generatedata necessary still? - yes until we have volumes of scouting data
-   - [ ] allianceselection.js
-   - [ ] checkauthentication.js
-   - [ ] current.js
-   - [ ] dashboard.js
-   - [ ] externaldata.js
-   - [ ] Index.js
-   - [ ] Login.js
-   - [ ] manualinput.js
-   - [ ] reports.js
-   - [ ] scouting.js
-   - [ ] scoutingpairs.js
-   - [ ] teammembers.js
+   - [ ] _**allianceselection.js**_
+   - [x] checkauthentication.js
+   - [ ] _**current.js**_
+   - [x] dashboard.js
+   - [ ] _**externaldata.js**_
+   - [x] Index.js
+   - [x] Login.js
+   - [ ] _**manualinput.js**_
+   - [ ] _**reports.js**_
+   - [ ] _**scouting.js**_
+   - [ ] _**scoutingpairs.js**_
+   - [ ] _**teammembers.js**_
 - [x] Change all getCurrent stuff to just use req.event.key and req.event.name
 
 # Feedback
