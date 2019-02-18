@@ -5,10 +5,10 @@
    1. Note the ‘event key’ for the event - e.g., 2018njbri
    1. **Click Teams** to load in team data for this event; go back to [Admin Index](https://scouting.team102.org/admin)
 1. Type in the ‘event key’ and click “Set current eventId”
-   * The ‘Current Event’ label should switch to the new ID
+   1. The ‘Current Event’ label should switch to the new ID
 1. Go into [See matches for the current event](https://scouting.team102.org/admin/current/matches)
 1. Click **Update All Matches**
-   * Matches will be listed once the data comes into the feed; go back to the [Admin Index](https://scouting.team102.org/admin)
+   1. Matches will be listed once the data comes into the feed; go back to the [Admin Index](https://scouting.team102.org/admin)
 1. Go into [Scouting Pairs](https://scouting.team102.org/admin/scoutingpairs)
 1. **Delete all pairs**; go back to [Admin Index](https://scouting.team102.org/admin)
 
