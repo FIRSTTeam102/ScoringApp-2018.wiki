@@ -14,6 +14,17 @@
 |**Tie**|Completing a MATCH with the same number of points as your opponent.|1 RP|
 |**Win**|Completing a MATCH with more points than your opponent.|2 RP|
 
+## Table Table 12-2 Qualification MATCH ranking criteria
+
+|Order Sort|Criteria|
+|---|---|
+|1st|Ranking Score|
+|2nd|Cumulative CARGO points|
+|3rd|Cumulative HATCH PANEL points|
+|4th|Cumulative HAB CLIMB points|
+|5th|Cumulative SANDSTORM BONUS points|
+|6th|Random sorting by the FMS|
+
 ## Table 12-3 Playoff MATCH Tiebreaker Criteria
 
 |Order Sort|Criteria|
@@ -136,4 +147,34 @@
 **H13. Don’t abuse ARENA access.** Team members (except DRIVERS, HUMAN PLAYERS, and COACHES) who are granted access to restricted areas in and around the ARENA (e.g. via TECHNICIAN button, event issued Media badges, etc.) may not coach or use signaling devices during the MATCH. Exceptions will be granted for inconsequential infractions and in cases concerning safety. _YELLOW CARD_
 
 **H14. Don’t mess with GAME PIECES.** Teams may not modify GAME PIECES in any way. _RED CARD_
+
+**H15. No throwing HATCH PANELS.** Team members may never throw HATCH PANELS. _RED CARD._
+
+**I2. Get inspected before playing a Qualification/Playoff MATCH.** A team is only permitted to participate in a Qualification or Playoff MATCH and receive Ranking or MATCH Points respectively if their ROBOT has passed an initial, complete Inspection. _If prior to the start of the MATCH, the team is not eligible to participate in the MATCH. If after the start of the MATCH, the entire ALLIANCE receives a RED CARD for that MATCH._
+
+## List of actions leading to **DISABLED**
+
+**S1. Dangerous ROBOTS:** not allowed. ROBOTS whose operation or design is dangerous or unsafe are not permitted. _If before the MATCH, the offending ROBOT will not be allowed to participate in the MATCH. If during the MATCH, the offending ROBOT will be DISABLED._
+
+**S5. ROBOTS, stay on the FIELD during the MATCH.** ROBOTS and anything they control, e.g. a GAME PIECE, may not contact anything outside the FIELD with the exception of brief incursions inside the CARGO Chute. _Offending ROBOT will be DISABLED._
+
+**C7. Be prompt/safe when coming to and going from the FIELD.** DRIVE TEAMS may not cause significant or repeated delays (during the event) to the start of a MATCH and/or to the FIELD reset after the MATCH. _If prior to the MATCH, the offending DRIVE TEAM’S ROBOT will be DISABLED._
+
+**C10. Plug in to/be in your PLAYER STATION.** The OPERATOR CONSOLE must be used in the PLAYER STATION to which the team is assigned, as indicated on the team sign. _If during a MATCH, DISABLED._
+
+**G1. Know your ROBOT setup.** When placed on the FIELD for a MATCH, each ROBOT must be:
+1. in compliance with all ROBOT rules, i.e. has passed Inspection (for exceptions regarding Practice MATCHES, see the Inspection & Eligibility Rules section),
+1. the only item left on the FIELD by the DRIVE TEAM,
+1. confined to its STARTING CONFIGURATION,
+1. set on their HAB PLATFORM, and
+1. supporting not more than one (1) GAME PIECE (as described in the Setup section).
+_If it is not a quick remedy the offending ROBOT will be DISABLED and, at the discretion of the Head REFEREE, must be re-inspected._
+
+**G22. Keep your BUMPERS together.** BUMPERS may not fail such that a segment completely detaches, any side of a ROBOT’s FRAME PERIMETER is exposed, or the team number or ALLIANCE color are indeterminate.
+
+**H4. COACHES and other teams: hands off the controls.** A ROBOT shall be operated solely by the DRIVERS and/or HUMAN PLAYERS of that team.
+
+## List of actions leading to **DISQUALIFIED**
+
+**C6. Show up to your MATCHES.** Each team must send at least one (1) member of its DRIVE TEAM to the ARENA and participate in each of the team’s assigned Qualification and Playoff MATCHES. The team should inform the Lead Queuer if the team’s ROBOT is not able to participate. _If ROBOT has not passed an initial, complete Inspection, DISQUALIFIED per I2._
 
