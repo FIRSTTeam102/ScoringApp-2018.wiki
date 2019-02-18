@@ -1,3 +1,4 @@
+# ToDo
 - [ ] Remove temporary hackiness - 'data1' references in \routes\reports.js and \views\reports\teamintel.pug (no longer need historical views)
 - [x] When the pit scouting data is being changed, repopulate the inputs/drop-down menus with old data
   * _Change scouting.js get pit to get the event key and then the pit data_
@@ -11,6 +12,13 @@
    * [[https://scotch.io/tutorials]] ➞ uses Express
 - [ ] Improve data displays (D3.js?)
 - [ ] Alliance selection process
+
+# Feedback
+* “What did you change?” option for pit scouting
+* TBA - Statuses data
+* Past matches & upcoming matches for each team should be in the same place
+* Colors of buttons are not clear
+* (Idea) Let users view data from previous years; save color palettes and logo from old years for viewability
 
 ---
 
