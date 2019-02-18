@@ -14,6 +14,17 @@
 |**Tie**|Completing a MATCH with the same number of points as your opponent.|1 RP|
 |**Win**|Completing a MATCH with more points than your opponent.|2 RP|
 
+## Table 12-3 Playoff MATCH Tiebreaker Criteria
+
+|Order Sort|Criteria|
+|---|---|
+|1st|Cumulative FOUL and TECH FOUL points due to opponent rule violations|
+|2nd|Cumulative CARGO points|
+|3rd|Cumulative HATCH PANEL points|
+|4th|Cumulative HAB CLIMB points|
+|5th|Cumulative SANDSTORM BONUS points|
+|6th|MATCH is replayed|
+
 ## Table 5-2 DESTINATION: DEEP SPACE rule violations
 
 |Penalty|Description|
@@ -58,9 +69,35 @@
 1. Becoming entangled
 1. Damaging
 
+**G16. Don’t touch opponents’ ROCKETS at the end of the MATCH.** During Qualification MATCHES, ROBOTS may not contact opponents’ ROCKETS starting at T-minus 20s. Incidental contact, i.e. unintentional contact where opponents’ actions are not impeded (e.g. minor contact while driving by the ROCKET), is an exception to this rule. _FOUL and opponents are awarded one (1) Complete ROCKET Ranking Point if neither of their ROCKETS are completed at T-minus 0s._
 
+**G17. If an opponent’s down, back off.** Fallen (i.e. tipped over) ROBOTS attempting to right themselves (either by themselves or with assistance from a partner ROBOT) have one ten (10) second grace period in which they may not be contacted by an opponent ROBOT. This protection lasts for either ten (10) seconds or until the protected ROBOT has completed the righting operation, whichever comes first.
+
+**G18. There’s a 5-count on pins.** ROBOTS may not pin an opponent’s ROBOT for more than five (5) seconds. A ROBOT will be considered pinned until the ROBOTS have separated by at least six (6) feet. The pinning ROBOT(s) must then wait for at least three (3) seconds before attempting to pin the same ROBOT again. Pinning is transitive through other objects. If the pinned ROBOT chases the pinning ROBOT upon retreat, the pinning ROBOT will not be penalized, and the pin will be considered complete. _FOUL, plus an additional FOUL for every five (5) seconds in which the situation is not corrected. If G9 and/or G10 are also being violated, additional FOUL escalates to TECH FOUL. If extended, RED CARD._
+
+**G19. Don’t tear others down to lift yourself up.** Strategies aimed at the destruction or inhibition of ROBOTS via attachment, damage, tipping, or entanglements are not allowed. _TECH FOUL and YELLOW CARD. If harm or incapacitation occurs as a result of the strategy, RED CARD_
+
+**G23. Keep your BUMPERS low.** BUMPERS must be in the BUMPER ZONE (see R25) during the MATCH unless a ROBOT is completely in its HAB ZONE or supported by a ROBOT completely in its HAB ZONE. A ROBOT is “completely in its HAB ZONE” if its BUMPERS are entirely between its ALLIANCE WALL and the vertical plane defined by its HAB LINE.
+
+**G24. Don’t overextend yourself.** ROBOTS may not extend more than 30 in (~76 cm). beyond their FRAME PERIMETER (see Figure 8-2).
+
+**H6. No wandering.** During the MATCH, DRIVERS, COACHES, and HUMAN PLAYERS may not contact anything outside the ALLIANCE STATION and TECHNICIANS may not contact anything outside their designated area.
+
+**H7. GAME PIECES through LOADING STATIONS only.** During the MATCH, team members may only enter GAME PIECES on to the FIELD through their LOADING STATIONS. _FOUL per GAME PIECE_
+
+**H8. COACHES, no GAME PIECES.** During a MATCH, COACHES may not touch GAME PIECES unless for safety purposes.
 
 ## List of **TECH FOULS**
 
 **G3. No defense.** During the SANDSTORM PERIOD, a ROBOT may not cross the FIELD such that its BUMPERS break the plane defined by their opponent’s CARGO SHIP LINE.
+
+**G20. Stay out of other ROBOTS.** Initiating deliberate or damaging contact with an opponent ROBOT on or inside the vertical extension of its FRAME PERIMETER, including transitively through a GAME PIECE, is not allowed. _TECH FOUL and YELLOW CARD_
+
+**H9. Between the (STARTING) LINES.** During the SANDSTORM PERIOD, COACHES, DRIVERS, and HUMAN PLAYERS may not break the vertical planes defined by the STARTING LINES, unless for safety purposes.
+
+**H10. No peeking.** During the SANDSTORM PERIOD, COACHES, DRIVERS, and HUMAN PLAYERS may not look over the top of the ALLIANCE WALL to overcome the effect of the SANDSTORM.
+
+## List of **YELLOW CARDS**
+
+## List of **RED CARDS**
 
