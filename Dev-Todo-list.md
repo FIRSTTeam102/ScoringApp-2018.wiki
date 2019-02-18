@@ -1,3 +1,3 @@
 - [ ] One
-- [*] Two
+- [x] Two
 - [ ] Three
