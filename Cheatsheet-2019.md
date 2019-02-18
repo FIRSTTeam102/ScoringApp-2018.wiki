@@ -1,6 +1,7 @@
 # Table of contents
 
 [Scoring opportunities](#table-5-1-destination-deep-space-scoring-opportunities)
+[Qualification ranking tiebreakers](#table-table-12-2-qualification-match-ranking-criteria)
 
 ---
 
