@@ -14,12 +14,16 @@
     * Unordered
   * More unordered
 
+---
+
 * Mixed
    1. Mixed
    1. Mixed
 * Mixed
    1. Mixed
    1. Mixed
+
+---
 
 1. Mixed
    * Mixed
