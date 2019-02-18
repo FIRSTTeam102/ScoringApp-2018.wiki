@@ -9,8 +9,8 @@
 |**HAB Climb Bonus:<br>Level 1**|each ROBOT which has climbed their HAB PLATFORM (value corresponds to the Level to which the ROBOT has climbed). A ROBOT that hasn’t fully crossed their HAB LINE to leave their HAB ZONE at any point during the MATCH isn’t eligible.|3|
 |**Level 2**|(ditto)|6|
 |**Level 3**|(ditto)|12|
-|**HAB Docking**|earning at least fifteen (15) HAB Climb Bonus points.|1 Ranking Point|
-|**One (1) Complete ROCKET**|completing at least one (1) ROCKET with six (6) scored HATCH PANELS and six (6) scored CARGO|1 Ranking Point|
-|**Tie**|Completing a MATCH with the same number of points as your opponent.|1 Ranking Point|
-|**Win**|Completing a MATCH with more points than your opponent.|2 Ranking Points|
+|**HAB Docking**|earning at least fifteen (15) HAB Climb Bonus points.|1 RP|
+|**One (1) Complete ROCKET**|completing at least one (1) ROCKET with six (6) scored HATCH PANELS and six (6) scored CARGO|1 RP|
+|**Tie**|Completing a MATCH with the same number of points as your opponent.|1 RP|
+|**Win**|Completing a MATCH with more points than your opponent.|2 RP|
 
