@@ -17,8 +17,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
   * **Setting up for development**
     * [[Install|Dev Install]]
     * [[Configure|Dev Configure]]
-    * [[Start/stop/test|Dev Start stop test]]
-    * [[Sync source|Dev Sync source]]
+    * [[General workflow|Dev Workflow]]
   * **Code breakdown**
     * [[Routes|Code Routes]]
     * [[Views|Code Views]]
