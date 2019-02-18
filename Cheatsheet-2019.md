@@ -97,7 +97,43 @@
 
 **H10. No peeking.** During the SANDSTORM PERIOD, COACHES, DRIVERS, and HUMAN PLAYERS may not look over the top of the ALLIANCE WALL to overcome the effect of the SANDSTORM.
 
-## List of **YELLOW CARDS**
+## List of **YELLOW** and **RED CARDS**
 
-## List of **RED CARDS**
+**S2. Wait for the green lights.** Team members may only enter the FIELD if the ROCKET’S nosecone LEDs are green, unless explicitly instructed by a REFEREE or an FTA. _Verbal warning. If repeated at any point during the event, YELLOW CARD. If egregious, RED CARD._
+
+**S3. Never step/jump over the guardrail.** Team members may only enter or exit the FIELD through open gates. _Verbal warning. If repeated at any point during the event, YELLOW CARD. If egregious, RED CARD._
+
+**S4. Humans, stay off the FIELD during the MATCH.** DRIVE TEAMS may not extend any body part into the FIELD during the MATCH. _YELLOW CARD_
+
+**C2. Be a good person.** All teams must be civil toward their team members, other team members, competition personnel, FIELD STAFF, and event attendees while at a FIRST® Robotics Competition event. _Behavior will be discussed with team or individual. Violations of this rule are likely to escalate to YELLOW or RED CARDS rapidly (i.e. the threshold for egregious or repeated violations is relatively low.)_
+
+**C3. Asking other teams to throw a MATCH – not cool.** A team may not encourage an ALLIANCE, of which it is not a member, to play beneath its ability. _Behavior will be discussed with team or individual. Violations of this rule are likely to escalate rapidly to YELLOW or RED CARDS and may lead to dismissal from the event (i.e. the threshold for egregious or repeated violations is relatively low.)_
+
+**C4. Letting someone coerce you in to throwing a MATCH – also not cool.** A team, as the result of encouragement by a team not on their ALLIANCE, may not play beneath its ability. _Behavior will be discussed with team or individual. Violations of this rule are likely to escalate rapidly to YELLOW or RED CARDS and may lead to dismissal from the event (i.e. the threshold for egregious or repeated violations is relatively low.)_
+
+**C6. Show up to your MATCHES.** Each team must send at least one (1) member of its DRIVE TEAM to the ARENA and participate in each of the team’s assigned Qualification and Playoff MATCHES. The team should inform the Lead Queuer if the team’s ROBOT is not able to participate. _If ROBOT has passed an initial, complete Inspection, RED CARD. If ROBOT has not passed an initial, complete Inspection, DISQUALIFIED per I2._
+
+**C7. Be prompt/safe when coming to and going from the FIELD.** DRIVE TEAMS may not cause significant or repeated delays (during the event) to the start of a MATCH and/or to the FIELD reset after the MATCH. _If prior to the MATCH, the offending DRIVE TEAM’S ROBOT will be DISABLED. If after the MATCH, YELLOW CARD._
+
+**C8. Don’t expect to gain by doing others harm.** Strategies clearly aimed at forcing the opposing ALLIANCE to violate a rule are not in the spirit of FIRST Robotics Competition and not allowed. Rule violations forced in this manner will not result in an assignment of a penalty to the targeted ALLIANCE. _FOUL. If egregious or repeated during the MATCH, YELLOW CARD._
+
+**G2. ROBOTS must be removed from the FIELD by hand (i.e. no enabling, power, etc.).** ROBOTS will not be re-enabled after the conclusion of the MATCH, nor will teams be permitted to tether to the ROBOT except in special circumstances (e.g. during TIMEOUTS, after Opening Ceremonies, before an immediate MATCH replay, etc.) and with the express permission from the FTA or a REFEREE. _YELLOW CARD_
+
+**G6. No throwing HATCH PANELS.** ROBOTS may not shoot HATCH PANELS into the air in a way that’s prohibited in R6, kick them across the floor using an active MECHANISM, or eject them across the floor in a forceful way (i.e. HATCH PANEL is caused to move a significant distance). _RED CARD_
+
+**G14. Don’t climb on each other unless in the HAB ZONE.** A ROBOT may not be fully supported by a partner ROBOT unless the supporting ROBOT is at least partially in its HAB ZONE. _YELLOW CARD_
+
+**G19. Don’t tear others down to lift yourself up.** Strategies aimed at the destruction or inhibition of ROBOTS via attachment, damage, tipping, or entanglements are not allowed. _TECH FOUL and YELLOW CARD._
+
+**G20. Stay out of other ROBOTS.** Initiating deliberate or damaging contact with an opponent ROBOT on or inside the vertical extension of its FRAME PERIMETER, including transitively through a GAME PIECE, is not allowed. _TECH FOUL and YELLOW CARD._
+
+**G21. Keep it together.** ROBOTS may not intentionally detach or leave parts on the FIELD. _RED CARD_
+
+**G24. Don’t overextend yourself.** ROBOTS may not extend more than 30 in (~76 cm). beyond their FRAME PERIMETER (see Figure 8-2). _If strategic (e.g. expansion results in scoring a GAME PIECE), RED CARD._
+
+**H5. Wireless devices not allowed.** During a MATCH, DRIVE TEAMS may not use electronic devices which have the capability of receiving communications from persons outside of the ARENA (e.g. cell phones or wearable technology). _YELLOW CARD_
+
+**H13. Don’t abuse ARENA access.** Team members (except DRIVERS, HUMAN PLAYERS, and COACHES) who are granted access to restricted areas in and around the ARENA (e.g. via TECHNICIAN button, event issued Media badges, etc.) may not coach or use signaling devices during the MATCH. Exceptions will be granted for inconsequential infractions and in cases concerning safety. _YELLOW CARD_
+
+**H14. Don’t mess with GAME PIECES.** Teams may not modify GAME PIECES in any way. _RED CARD_
 
