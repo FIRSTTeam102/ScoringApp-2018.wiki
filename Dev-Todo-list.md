@@ -1,5 +1,5 @@
 # General ToDo
-- [x][x][x] Remove temporary hackiness - 'data1' references in \routes\reports.js and \views\reports\teamintel.pug (no longer need historical views)
+- [ ] Remove temporary hackiness - 'data1' references in \routes\reports.js and \views\reports\teamintel.pug (no longer need historical views)
 - [x] When the pit scouting data is being changed, repopulate the inputs/drop-down menus with old data
    - [x] Change scouting.js get pit to get the event key and then the pit data_
    - [x] Send the pit data to the view
