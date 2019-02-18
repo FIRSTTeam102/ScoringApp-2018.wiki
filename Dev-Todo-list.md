@@ -4,7 +4,7 @@
   * _Send the pit data to the view_
   * _Update view to pre-populate the fields with the pit data_
 - [ ] Change link text(s) to [buttons] (or at least a link that looks like one e.g. add an underline or change the color) to demonstrate clickability
-- [ ] Manual match schedule / scores - [[see notes|Notes Manual match schedule scores]]
+- [ ] Manual match schedule / scores - [[see details|Notes Manual match schedule scores]]
 - [ ] Update pit scouting data in place (with prior values visible)
 - [ ] Upload photos of robots during pit scouting (look this up) > may need Express Generator or Formidable 
    * [[https://www.w3schools.com]] ➞ uses Formidable
