@@ -2,6 +2,8 @@
 
 Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Scoring App. If you find information out of date, please contact the team.
 
+  * [[Current to-do list|Dev Todo list]]
+
 ## **[[Looking for help?|Getting Help]]**
 
   * **[[Wiki Style Guide]]**
@@ -13,15 +15,15 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
     * [[Administration tasks|HowTo Admin]]
     * [[Scouting Lead runbook|HowTo Scouting Lead]]
   * **Setting up for development**
-    * [[Install]]
-    * [[Configure]]
-    * [[Start/stop/test]]
-    * [[Sync source]]
+    * [[Install|Dev Install]]
+    * [[Configure|Dev Configure]]
+    * [[Start/stop/test|Dev Start stop test]]
+    * [[Sync source|Dev Sync source]]
   * **Code breakdown**
-    * [[Routes]]
-    * [[Views]]
-    * [[Styles]]
+    * [[Routes|Code Routes]]
+    * [[Views|Code Views]]
+    * [[Styles|Code Styles]]
   * **Sysadmin runbook**
-    * [[Start, stop, restart]]
-    * [[Where to find logs]]
-    * [[Backup/restore database]]
+    * [[Start, stop, restart|Ops Start stop restart]]
+    * [[Where to find logs|Ops Using the logs]]
+    * [[Backup/restore database|Ops Database operations]]
