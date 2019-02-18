@@ -14,10 +14,23 @@
 - [ ] Alliance selection process
 
 # Code cleanup/documentation (un-bold when cleaned up, un-italicize when fully documented)
-- [ ] x
-   - [ ] x
-- [ ] x
-   - [ ] x
+- [ ] _reports/ (view folder)_
+   - [ ] audit.js
+   - [ ] adminindex.js
+      * */admin/generatedata necessary still? - yes until we have volumes of scouting data
+   - [ ] allianceselection.js
+   - [ ] checkauthentication.js
+   - [ ] current.js
+   - [ ] dashboard.js
+   - [ ] externaldata.js
+   - [ ] Index.js
+   - [ ] Login.js
+   - [ ] manualinput.js
+   - [ ] reports.js
+   - [ ] scouting.js
+   - [ ] scoutingpairs.js
+   - [ ] teammembers.js
+- [x] Change all getCurrent stuff to just use req.event.key and req.event.name
 
 # Feedback
 * “What did you change?” option for pit scouting
