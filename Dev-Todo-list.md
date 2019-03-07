@@ -7,7 +7,7 @@
 - [ ] Change link text(s) to [buttons] (or at least a link that looks like one e.g. add an underline or change the color) to demonstrate clickability
 - [ ] Manual match schedule / scores - [[see details|Notes Manual match schedule scores]]
 - [ ] Update pit scouting data in place (with prior values visible)
-- [ ] Upload photos of robots during pit scouting (look this up) > may need Express Generator or Formidable
+- [x] Upload photos of robots during pit scouting (look this up) > may need Express Generator or Formidable
    * [[ToDo Image uploads]]
    * [[https://www.w3schools.com]] ➞ uses Formidable
    * [[https://scotch.io/tutorials]] ➞ uses Express
