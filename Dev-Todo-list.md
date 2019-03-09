@@ -82,6 +82,7 @@ Admin options:
    - [ ] _**scoutingpairs.js**_
    - [ ] _**teammembers.js**_
    - [ ] _**images.js**_
+   - [ ] _**AvatarStorage.js**_
 - [x] Change all getCurrent stuff to just use req.event.key and req.event.name
 
 # Feedback
