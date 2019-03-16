@@ -25,3 +25,5 @@ Once scores are in the system, that match is now flagged as completed/finished.
 Go to the [Admin Index](https://scouting.team102.org/admin); go into [Scouting audit](https://scouting.team102.org/admin/audit)
 
 For each assigned scouter, will show a ‘Y’ if they did the scouting, a ‘C’ if it was done but someone else covered it for them, or an ‘N’ if it wasn’t done at all.
+
+### To update the match scouting schedule after each break (when using the 'every 5...' process)
