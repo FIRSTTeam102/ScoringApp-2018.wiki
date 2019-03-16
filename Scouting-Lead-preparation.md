@@ -44,3 +44,16 @@
    1. _**THIS ACTION DELETES EXISTING MATCH SCOUTING DATA FOR THIS EVENT IF ANY EXISTS**_
    1. Re-type in your password to confirm; go back to the [Admin Index](https://scouting.team102.org/admin)
    1. **Click on the [Match Scouting](https://scouting.team102.org/dashboard/matches) option in the top nav bar to see upcoming Match Scouting assignments**
+      1. The above creates a "scout-focused" schedule, where scouts 'follow' teams.
+1. To instead create a "every 5 matches..." schedule, NEXT click **Clear all MATCH SCORING assignments**
+   1. With this option, you can also include support folks, parents, etc. in the process
+1. Re-type in your password to confirm
+1. Add in any support/etc. individuals you want included in the match rotation by checking additional names
+   1. If you have 6 total scouts assigned + checked folks, then everyone will always be scouting
+   1. If you have 9 total, then folks will be on for 10 matches, off for 5, on for 10, etc.
+   1. If you have 12 total, then everyone will be on for 5, off for 5, etc.
+      1. If you have more than 12, then folks will occasionally have longer breaks
+   1. If you have (say) 18 total, then folks will be on for 5, off for 10, etc.
+1. This will create a schedule up to the next break. Once the last match before the break has been finished and updated in the DB, click this again to get a new schedule up to the _following_ break, etc.
+
+
