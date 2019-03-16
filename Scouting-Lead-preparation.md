@@ -54,6 +54,7 @@
    1. If you have 12 total, then everyone will be on for 5, off for 5, etc.
       1. If you have more than 12, then folks will occasionally have longer breaks
    1. If you have (say) 18 total, then folks will be on for 5, off for 10, etc.
-1. This will create a schedule up to the next break. Once the last match before the break has been finished and updated in the DB, click this again to get a new schedule up to the _following_ break, etc.
+
+This will create a schedule up to the next break. Once the last match before the break has been finished and updated in the DB, click this again to get a new schedule up to the _following_ break, etc.
 
 
