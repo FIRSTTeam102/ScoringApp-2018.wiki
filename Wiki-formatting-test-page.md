@@ -31,3 +31,8 @@
 1. Mixed
    * Mixed
    * Mixed
+
+---
+
+[ ] Empty Box
+[X] Checked Box
