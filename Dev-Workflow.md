@@ -41,4 +41,3 @@ Includes references to shortcuts on _GEARHEADS-8_
 
 # Notes
 - Inside the root of the server's directory lies a `.dbUser` file. It contains, in JSON format, a `username` and `password` for the app to access the database. For security purposes, it is not uploaded to github.
-How to connect to repository???
