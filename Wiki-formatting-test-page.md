@@ -34,5 +34,5 @@
 
 ---
 
-- [O] Empty Box
+- ( ) Empty Box
 - [X] Checked Box
