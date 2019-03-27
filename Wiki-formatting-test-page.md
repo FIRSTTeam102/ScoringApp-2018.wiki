@@ -34,4 +34,5 @@
 
 ---
 
-
+- [ ] Empty Box
+- [X] Checked Box
