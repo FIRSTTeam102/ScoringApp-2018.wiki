@@ -20,6 +20,8 @@ Scrolling down you'll see the schedule of which matches you're assigned to scout
 
 <a href="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Scout_dashboard_Match_scouting_assignments.jpg"><img src="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Scout_dashboard_Match_scouting_assignments.jpg" alt="Pit scouting assignments" width="270" height="555"/></a>
 
+Usually you'll be assigned matches in blocks of 5, or blocks of 3, etc. Depending on the number of scouts in the rotation some blocks of assignments (or breaks) may be longer than others. When you have a break, keep an eye on when you need to be back and ready to scout again!
+
    * Red and Blue buttons indicate match scoring for that team number in that match. The color corresponds to which alliance that team will be on. Click the button to go into the [[Match Scoring form|HowTo Match scoring]]
    * Grey buttons are where a match scoring survey has been submitted. As the underlying FIRST data is updated from TBA completed matches will be hidden. (But while they're visibile, you can click on the button to go in and edit a submission if needed)
 
