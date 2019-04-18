@@ -3,7 +3,9 @@
 Go to the [Scouter login page](https://scouting.team102.org/login/scouter?alert=Sign%20in%20here!
 ) and login with your username and password.
 
-You'll see a "dashboard" with your Pit Scouting assignments (and scroll down for your upcoming Match Scouting assignments).
+If you've been assigned teams to pit scout, you'll see a "dashboard" with your Pit Scouting assignments (and scroll down for your upcoming Match Scouting assignments).
+
+_Note: If you don't see the "dashboard", click into 'One-off match scouting' and note where your name is on the schedule of teams and matches_
 
 ## Pit scouting dashboard
 
@@ -18,5 +20,11 @@ Scrolling down you'll see the schedule of which matches you're assigned to scout
 
 <a href="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Scout_dashboard_Match_scouting_assignments.jpg"><img src="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Scout_dashboard_Match_scouting_assignments.jpg" alt="Pit scouting assignments" width="270" height="555"/></a>
 
-2. Go to the [Pit Scouting page](https://scouting.team102.org/dashboard/pits) to see your pit assignment(s)
-3. Go to the [Match Scouting page](https://scouting.team102.org/dashboard/matches) to see your match assignment(s)
+   * Red and Blue buttons indicate match scoring for that team number in that match. The color corresponds to which alliance that team will be on. Click the button to go into the [[Match Scoring form|HowTo Match scoring]]
+   * Grey buttons are where a match scoring survey has been submitted. As the underlying FIRST data is updated from TBA completed matches will be hidden. (But while they're visibile, you can click on the button to go in and edit a submission if needed)
+
+### Older links
+
+Go to the [Pit Scouting page](https://scouting.team102.org/dashboard/pits) to see your pit assignment(s)
+
+Go to the [Match Scouting page](https://scouting.team102.org/dashboard/matches) to see your match assignment(s)
