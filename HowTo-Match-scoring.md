@@ -53,3 +53,4 @@ Be sure to fill in the 'Other comments and notes' field with good observations (
 
 When you've finished, click the 'Submit' button.
 
+> Don't navigate away from the page until you see that the submission completed successfully and you've been redirected to your dashboard!
