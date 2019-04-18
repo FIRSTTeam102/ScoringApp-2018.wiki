@@ -27,8 +27,9 @@ Usually you'll be assigned matches in blocks of 5, or blocks of 3, etc. Dependin
       * **Click the button to go into the [[Match Scoring form|HowTo Match scoring]]**
    * Grey buttons are where a match scoring survey has been submitted. As the underlying FIRST data is updated from TBA completed matches will be hidden. (But while they're visibile, you can click on the button to go in and edit a submission if needed)
 
-### Older links
+## Other entry points
 
-Go to the [Pit Scouting page](https://scouting.team102.org/dashboard/pits) to see your pit assignment(s)
+Sometimes folks want to help out and/or need to cover for teammates.
 
-Go to the [Match Scouting page](https://scouting.team102.org/dashboard/matches) to see your match assignment(s)
+   * Go to the [Pit Scouting page](https://scouting.team102.org/dashboard/pits) to see **all** pit assignment(s)
+   * Go to the [Match Scouting page](https://scouting.team102.org/dashboard/matches) to see **all** match scoring assignment(s)
