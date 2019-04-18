@@ -37,4 +37,4 @@ Either AFTER or completely BEFORE uploading the photo, go through the questionna
 When you're done, click 'Submit' at the bottom. Again - occasionally this make take a very long time, be patient.
   * If there's an issue with network connectivity, the page should report that it couldn't save; if so, move to where you can get connectivity again and click 'Submit' again
 
-Don't navigate away from the page until you see that the submission completed successfully and you've been redirected to your dashboard!
+> Don't navigate away from the page until you see that the submission completed successfully and you've been redirected to your dashboard!
