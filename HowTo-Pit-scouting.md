@@ -16,3 +16,4 @@ In the text fields, please be as descriptive as possible!
 
 ## Uploading photos
 
+<a href="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Pit_scouting_1.jpg"><img src="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Pit_scouting_1.jpg" alt="Uploading photos" width="270" height="555"/></a>
