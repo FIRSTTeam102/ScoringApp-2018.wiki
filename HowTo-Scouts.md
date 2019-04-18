@@ -7,7 +7,7 @@ You'll see a "dashboard" with your Pit Scouting assignments and (scroll down) yo
 
 <a href="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Scout_dashboard_Pit_scouting_assignments.jpg"><img src="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Scout_dashboard_Pit_scouting_assignments.jpg" alt="Pit scouting assignments" width="270" height="555"/></a>
 
-   * Orange buttons indicate pit scouting still needs to be done
+   * Orange buttons indicate pit scouting still needs to be done - click the button to go into the 
    * Grey buttons are where a pit scouting survey has been submitted (but you can click on the button to go in and edit it if needed)
 
 Scrolling down you'll see the schedule of which matches you're assigned to scout.
