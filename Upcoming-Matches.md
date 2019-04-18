@@ -10,3 +10,5 @@ The initial 'compare alliances' view shows a quick at-a-glance summary of the **
 
 Click into the orange 'Stats for BOTH alliances' button to see maximum (or average) metric values for each robot on each alliance - useful for gauging who is likely to attempt to play defense, who can score what kind of game pieces (and how many), what are their usual end game abilities, etc.
 
+<a href="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Before_match_Compare_alliances.jpg"><img src="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Before_match_Compare_alliances.jpg" alt="Compare alliances" width="270" height="555"/></a>
+
