@@ -5,7 +5,7 @@ Go to the [Scouter login page](https://scouting.team102.org/login/scouter?alert=
 
 You'll see a "dashboard" with your Pit Scouting assignments and (scroll down) your upcoming Match Scouting assignments.
 
-[[/master/public/images/wiki/Scout_dashboard_Pit_scouting_assignments.jpg|Pit scouting assignments]]
+[[https://github.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Scout_dashboard_Pit_scouting_assignments.jpg|Pit scouting assignments]]
 
 
 
