@@ -5,7 +5,7 @@ Go to the [Scouter login page](https://scouting.team102.org/login/scouter?alert=
 
 If you've been assigned teams to pit scout, you'll see a "dashboard" with your Pit Scouting assignments (and scroll down for your upcoming Match Scouting assignments).
 
-_Note: If you don't see the "dashboard", click into 'One-off match scouting' and note where your name is on the schedule of teams and matches_
+_**Note:** If you are not in the Pit Scouting assignments (you're a team member who was added in later; or a parent helping out; etc.), you'll see an "Unassigned" page. Click into 'One-off match scouting' and note where your name is on the schedule of teams and matches._
 
 ## Pit scouting dashboard
 
