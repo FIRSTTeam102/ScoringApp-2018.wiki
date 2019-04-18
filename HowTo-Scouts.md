@@ -1,6 +1,11 @@
 # For scouters with logins ONLY:
-1. Go to the [Scouter login page](https://scouting.team102.org/login/scouter?alert=Sign%20in%20here!
-) and login with your username and password
+
+Go to the [Scouter login page](https://scouting.team102.org/login/scouter?alert=Sign%20in%20here!
+) and login with your username and password.
+
+You'll see a "dashboard" with your Pit Scouting assignments and (scroll down) your upcoming Match Scouting assignments.
+
+[[/public/images/wiki/Scout_dashboard_Pit_scouting_assignments.jpg|Pit scouting assignments]]
 
 
 
