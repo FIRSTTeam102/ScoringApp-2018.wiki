@@ -6,6 +6,7 @@ Select a team and click [Stats](https://scouting.team102.org/)
 
 Buttons:
   * Show [[upcoming matches|Upcoming Matches]] for this team
+    * This is how to get to **comparing alliances** (great for drive team prep!)
   * Show all of this team's scouting & FIRST data in the DB for the current year
 
 Click on twisties to open sections:
