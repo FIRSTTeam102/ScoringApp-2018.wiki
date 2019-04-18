@@ -30,7 +30,7 @@ If you go into the form and do not yet see a photo, that means one hasn't been u
 
 ## Filling in the questionnaire
 
-<a href="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Pit_scouting_2.jpg"><img src="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Pit_scouting_2.jpg" alt="Uploading photos" width="270" height="555"/></a>
+<a href="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Pit_scouting_2.jpg"><img src="https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-2018/master/public/images/wiki/Pit_scouting_2.jpg" alt="Fill in questionnaire" width="270" height="555"/></a>
 
 Either AFTER or completely BEFORE uploading the photo, go through the questionnaire and talk to the team and get answers to the questions/etc.
 
