@@ -6,7 +6,7 @@ When doing pit scouting, you are expected to:
 
 _**NOTE:** Upload the photo **independently** of submitting the rest of the form!_
 
-If you populate both at the same time, the photo upload button will _ONLY_ upload the photo, and the questionnaire submit will _ONLY_ upload the questionnaire.
+   * If you populate both at the same time, the photo upload button will _ONLY_ upload the photo, and the questionnaire submit will _ONLY_ upload the questionnaire.
 
 ### The basics of the questionnaire
 
