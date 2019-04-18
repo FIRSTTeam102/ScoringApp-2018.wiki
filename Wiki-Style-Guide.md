@@ -82,16 +82,15 @@ The sidebar used in this wiki causes a few problems with preformatted text. This
 
 ## The Main Table Of Contents ##
 
-If you make a page, you will most likely want it to be displayed on the main Libgdx wiki Table of contents and the sidebar Table of Contents. When you create an article, please create a second edit of the Home page with the appropriate positioning of your article. Mirror this change in the sidebar ToC, as to maintain likeness between the two.
+If you make a page, you will most likely want it to be displayed on the main Team 102 wiki Table of contents and the sidebar Table of Contents. When you create an article, please create a second edit of the Home page with the appropriate positioning of your article. Mirror this change in the sidebar ToC, as to maintain likeness between the two.
 
 ### Non pages on the Table of Contents ###
 
-The Table of contents contains a few pages that do not have a link, and are appended with a `??`. This is to signify that during translation from Google Code wiki to Github Wiki, there were a couple of pages without links. If you have something to contribute on the topic of one of those pages without a page (yet!), please feel free to add a page, and add your content, then reflect your changes in the ToC by adding a link.
-
+The Table of contents may contain references to pages that don't exist yet. As with other "anticipatory" links, when you click on one of those you'll get the chance to start editing the new page.
 
 ## Tables of Contents per page ##
 
-Tables of contents have to be manually created on a per-page basis. For an example of how to do so outside of this section, please refer to our [[box2d]] article.
+Tables of contents have to be manually created on a per-page basis. For an example of how to do so outside of this section, please refer to the LibGDX [[box2d]] article.
 
 When creating headers in markdown, we specify using a number of octothorpes (`#`) that define the header level. When we create a header `## Comments and Questions/Concerns ##` in an article entitled `Help Me` the corresponding link would be `help-me#comments-and-questionsconcerns` 
 
@@ -99,9 +98,7 @@ so when we go to make our table of contents, it would be in an unordered list, a
 
 ## Adding Images ##
 
-Images need to be added manually through a desktop interface (A.K.A. not through the github web interface). Images are stored in the `images/` of the libgdx wiki, which arent accessed through the libgdx wikis github interface. To add an image, you must clone the repo: `$ git clone https://github.com/libgdx/libgdx.wiki.git` add your images to the images folder using the appropriate naming scheme `my-page-name#` where # is the order of the picture displayed on the page (this can be ommitted if only one image is used in the page, but recommended). Images are linked to with the following syntax (assuming the image is stored in the `images/` directory) `[ [images/using-libgdx-with-intellij-idea01.png] ]` (without the spaces in between brackets) which will display:
-
-[[images/using-libgdx-with-intellij-idea01.png]]
+Upload images into the 'wiki' subdirectory under public, under images. Link to them using full HTML URLs; if needed use an anchor around the images to point to the original (potentially large) image while within the anchor, include an img tag which downscales the image (if needed).
 
 
 ## Large Multi-Page Edits ##
